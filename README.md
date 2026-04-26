@@ -1,0 +1,2 @@
+# SOFTWARE-FJ
+componente práctico
